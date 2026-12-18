@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Curious Edition</title>
+<meta name="claude:search" content="Home page of The Curious Edition, a free library of illustrated story editions for curious adults. Visitors read the first edition, The Week We Inherited, see the seven subject lenses each edition explores, and sign up for the next one. Editorial magazine look with paper-cut illustrations on cream paper and deep navy.">
+<meta name="description" content="A small library of illustrated stories for curious adults. One question per edition, followed through history, science, faith and language. Free to read.">
+<meta property="og:title" content="The Curious Edition">
+<meta property="og:description" content="The world is stranger than it seems. Free illustrated stories about the things we rarely question.">
+<meta property="og:image" content="img/og.jpg">
+<link rel="artifact-thumbnail" href="img/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F4EDE5,#131829);--ink:light-dark(#1A2340,#EFE6DA);--soft:light-dark(#4A5068,#B9B2A6);--rule:light-dark(#C4BBA8,#3A4158);--card:light-dark(#FBF7F1,#1A2034);--cobalt:light-dark(#2B4EA2,#8EA8F0);--gold:light-dark(#8C6418,#D6A44B);--night:#0C1124;--paper:#F4EDE5}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px)}
+a{color:inherit}img{max-width:100%;height:auto;display:block}
+.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;font-weight:700;text-decoration:none;border:1.5px solid currentColor}
+.btn.fill{background:var(--paper);color:var(--night);border-color:var(--paper)}
+a:focus-visible,button:focus-visible{outline:3px solid #8EA8F0;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="icon" type="image/png" sizes="32x32" href="img/logo-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="img/logo-64.png">
+<link rel="apple-touch-icon" href="img/logo-180.png">
+</head>
+<body>
+
+<style>
+.top{background:var(--night);color:var(--paper);display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:space-between;padding:16px max(5vw,16px)}
+.wm{font:600 21px "Playfair Display",serif;text-decoration:none;display:inline-flex;align-items:center;gap:10px}.wm img{display:block}
+.wm i{color:#D6A44B}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:15px;font-weight:600;align-items:center}
+.top nav a{text-decoration:none;color:#D9D1C4;min-height:44px;display:inline-flex;align-items:center}
+.top nav a:hover{color:var(--paper)}
+.top nav .btn{color:var(--paper);min-height:44px;padding:0 16px}
+</style>
+<header class="top">
+<a class="wm" href="#"><img src="img/logo-64.png" width="34" height="34" alt="">The <i>Curious</i> Edition</a>
+<nav aria-label="Main"><a href="#library">The questions</a><a href="#how">Follow a question</a><a href="#free">Why it's free</a><a class="btn" href="#signup">Stay curious</a></nav>
+</header>
+
+<style>
+.hero{background:var(--night);color:var(--paper);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:stretch}
+.hero .txt{padding:clamp(40px,6vw,96px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center;gap:20px;max-width:680px;margin-left:auto}
+.hero h1{font-size:clamp(40px,5.6vw,68px);color:var(--paper)}
+.hero h1 em{color:#D6A44B}
+.hero p{font-size:clamp(18px,1.6vw,20px);color:#E2D9CC;max-width:52ch;margin:0}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.hero .cta .btn:not(.fill){color:var(--paper)}
+.hero picture{display:block;min-height:100%}
+.hero picture img{width:100%;height:100%;min-height:440px;object-fit:cover;object-position:50% 70%}
+.note{font-size:14px;color:#B9B2A6}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.hero picture{order:-1}.hero picture img{min-height:0;max-height:62vh}.hero .txt{margin:0}}
+</style>
+<section class="hero" aria-labelledby="h1">
+<div class="txt">
+<h1 id="h1">The world is stranger <em>than it seems.</em></h1>
+<p>Behind the things we rarely question are stories worth knowing: the way we work, the words we speak, the traditions we inherit, the rules nobody remembers agreeing to. Every edition begins with a question and follows it somewhere unexpected.</p>
+<div class="cta"><a class="btn fill" href="editions/why-seven-days/index.html">Follow your curiosity →</a><a class="btn" href="#signup">Stay curious</a></div>
+<p class="note">Always curious. Always free.</p>
+</div>
+<picture><source media="(max-width:860px)" srcset="img/hero-wide.jpg"><img src="img/hero-tall.jpg" width="895" height="1120" alt="Night over ancient Babylon. A scribe on a rooftop writes on a clay tablet by lamplight beneath the Moon and five planets."></picture>
+</section>
+
+<style>
+.lib-head{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;justify-content:space-between;border-bottom:2px solid var(--ink);padding-bottom:14px}
+.lib-head p{margin:0;color:var(--soft)}
+.feat{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);padding:clamp(24px,3vw,40px) 0;border-bottom:1px solid var(--rule);text-decoration:none}
+.feat img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;align-self:start}
+.issue{font-weight:700;color:var(--gold);font-size:15px}
+.feat h3{font-size:clamp(30px,3.6vw,46px);margin:8px 0 14px}
+.feat p{margin:0 0 12px;max-width:50ch}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;color:var(--soft);margin:14px 0 22px}
+.feat .btn{color:var(--ink)}
+.feat:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.next{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);padding:28px 0;align-items:center}
+.blank{aspect-ratio:16/5;border:1.5px dashed var(--rule);display:flex;align-items:center;justify-content:center;color:var(--soft);font:italic 600 22px "Playfair Display",serif;padding:16px;text-align:center}
+.next p{margin:6px 0 0;color:var(--soft)}
+.next a{color:var(--cobalt);font-weight:700}
+@media(max-width:760px){.feat,.next{grid-template-columns:1fr}}
+</style>
+<section class="band" id="library" aria-labelledby="libh"><div class="wrap">
+<div class="lib-head"><h2 id="libh">The things we wonder about</h2><p>One question per edition. Read them in any order.</p></div>
+<a class="feat" href="editions/why-seven-days/index.html">
+<img src="img/hero-wide.jpg" width="1344" height="756" alt="" loading="lazy">
+<div>
+<div class="issue">Edition 001 · Time, power &amp; human nature</div>
+<h3>The Week We Inherited</h3>
+<p>Seven days. Thousands of years. Countless decisions you never made. Follow the week from Babylonian rooftops to the invention of the weekend, then see what the rest of the world did with the same seven days.</p>
+<div class="meta"><span>12 short chapters</span><span>About 15 minutes</span><span>7 ways to go deeper</span></div>
+<span class="btn">Start reading</span>
+</div>
+</a>
+<div class="next">
+<div class="blank">Edition 002 is in the works</div>
+<div><div class="issue">Edition 002 · Another question is brewing</div><p>Join the list and it arrives the day it's published. <a href="#signup">Stay curious</a></p></div>
+</div>
+</div></section>
+
+<style>
+.how{background:var(--card);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,48px);margin-top:28px}
+.steps div{border-top:2px solid var(--ink);padding-top:14px}
+.steps h3{font-size:23px;margin-bottom:8px}
+.steps p{margin:0;color:var(--soft);font-size:16.5px}
+.lenses{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;margin-top:clamp(28px,4vw,48px)}
+.lenses figure{margin:0;text-align:center;font-size:14px;font-weight:600;color:var(--soft)}
+.lenses img{width:100%;max-width:120px;margin:0 auto 8px}
+@media(max-width:860px){.steps{grid-template-columns:1fr}.lenses{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+<section class="band how" id="how" aria-labelledby="howh"><div class="wrap">
+<h2 id="howh">Follow a question</h2>
+<div class="steps">
+<div><h3>Read the story</h3><p>Each edition opens with something you didn’t know you didn’t know, then tells the story in order, with an illustration for every chapter. About fifteen minutes.</p></div>
+<div><h3>Go down the rabbit hole</h3><p>Pick a question, then pick how deep to go: a quick discovery, a little further, or a deep dive with counterpoints and sources. Notes you write stay with you.</p></div>
+<div><h3>Keep exploring with AI</h3><p>Every edition ends with a starter prompt. Paste it into a free Claude, ChatGPT or Gemini chat and follow any thread you like.</p></div>
+</div>
+<div class="lenses" id="lenses"></div>
+</div></section>
+
+<style>
+.free{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:start}
+.free blockquote{margin:0;font:600 clamp(28px,3.4vw,42px)/1.15 "Playfair Display",serif}
+.free blockquote em{color:var(--gold)}
+.free p{margin:0 0 14px;max-width:60ch}
+.free ul{margin:6px 0 18px;padding-left:20px}.free li{margin:6px 0}
+#support{display:none}
+@media(max-width:760px){.free{grid-template-columns:1fr}}
+</style>
+<section class="band" id="free" aria-labelledby="freeh"><div class="wrap free">
+<div><h2 id="freeh" class="issue" style="font:700 15px 'Source Sans 3',sans-serif;margin-bottom:12px">Why it's free</h2><blockquote>Curiosity shouldn't need a <em>credit card</em>.</blockquote></div>
+<div>
+<p>Most of what people know about history, science and culture was handed down freely by someone who loved it. The Curious Edition keeps that going. Every edition is free to read in full.</p>
+<ul><li>No account to read</li><li>No paywall halfway through</li><li>Sources listed in every edition, so you can check our work</li></ul>
+<p>If an edition gives you something to talk about at dinner, share it with someone who would enjoy it. That's how a free library grows.</p>
+<a class="btn" id="support" href="#">Support the next edition</a>
+</div>
+</div></section>
+
+<style>
+.sign{background:var(--night);color:var(--paper)}
+.sign .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.sign h2{color:var(--paper)}
+.sign p{color:#E2D9CC;margin:12px 0 0;max-width:46ch}
+.slot{min-height:80px;display:flex;align-items:center}
+.slot .wait{color:#B9B2A6;font-size:16px;border:1.5px dashed #3A4158;padding:18px;width:100%}
+@media(max-width:760px){.sign .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band sign" id="signup" aria-labelledby="sh"><div class="wrap">
+<div><h2 id="sh">Stay curious</h2><p>One email when a new edition is published. A free story, start to finish, and nothing you didn't ask for.</p></div>
+<div class="slot" id="slot">
+<!-- Paste the beehiiv embed for the Curious Edition list here, then delete the line below. -->
+<p class="wait">The signup form opens soon.</p>
+</div>
+</div></section>
+
+<style>
+footer{padding:28px max(5vw,16px);font-size:15px;color:var(--soft);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;border-top:1px solid var(--rule)}
+footer b{font-family:"Playfair Display",serif;color:var(--ink);font-weight:600}
+</style>
+<footer><span><b>The Curious Edition</b> · For people who collect ideas.</span><span>Always curious. Always free. · A Trilight Creative Studio publication</span></footer>
+
+<script>
+{
+const SUPPORT_LINK='';
+const L=[['astronomy','Astronomy'],['astrology','Astrology'],['religion','Religion'],['government','Government'],['language','Language'],['industry','Industry'],['science','Science']];
+document.getElementById('lenses').innerHTML=L.map(([f,n])=>`<figure><img src="img/tiles/${f}.png" width="240" height="240" alt="" loading="lazy">${n}</figure>`).join('');
+if(SUPPORT_LINK){const s=document.getElementById('support');s.href=SUPPORT_LINK;s.style.display='inline-flex';}
+}
+</script>
+</body>
+</html>
